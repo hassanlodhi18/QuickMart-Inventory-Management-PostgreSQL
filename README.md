@@ -1,0 +1,1 @@
+# QuickMart-Inventory-Management-PostgreSQL
